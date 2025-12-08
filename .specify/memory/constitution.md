@@ -1,55 +1,41 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+Version change: N/A → 1.0.0
+Modified principles: N/A (new constitution)
+Added sections: All principles and sections (new constitution)
+Removed sections: N/A
+Templates requiring updates: ⚠ pending review of .specify/templates/plan-template.md, .specify/templates/spec-template.md, .specify/templates/tasks-template.md
+Follow-up TODOs: None
+-->
+# Two-Step AI-Native Textbook + RAG System for Physical AI & Humanoid Robotics Learning Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### Content-First Approach
+All textbook content must be accurate, clear, and structured according to the course outline; Each module (ROS 2, Digital Twin, NVIDIA Isaac, VLA) must be complete with diagrams, examples, and sample code before moving to RAG implementation
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### Spec-Driven Development
+All development follows Spec-Kit Plus methodology with book creation (sp.book → chapters → pages) as the primary workflow; Content must fit directly into the existing Docusaurus project structure
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### Two-Phase Implementation (NON-NEGOTIABLE)
+Phase 1: Complete textbook creation with all 4 modules before any RAG features; Phase 2: Only after Step 1 completion, implement RAG chatbot and advanced features; Phases must remain completely separate
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### Quality and Accuracy
+All technical content must be factually accurate with proper code examples for ROS2, Gazebo, Isaac, and Whisper; Weekly plans, assessments, and hardware specifications must align with course requirements
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### Reproducible and Deployable
+All outputs must be reproducible and Spec-Kit Plus compliant; Content must be fully deployable to GitHub Pages once Step 1 is completed
 
-### [PRINCIPLE_6_NAME]
+### Technology Integration
+Integration of OpenAI Agents/ChatKit SDKs, FastAPI backend, Neon Serverless Postgres, and Qdrant Cloud for RAG functionality in Phase 2; Claude Code Subagents and Skills must be incorporated where appropriate
 
+## Technical Requirements
+Support for ROS 2 (nodes, topics, URDF, rclpy), Digital Twin (Gazebo, Unity, sensors), NVIDIA Isaac (Isaac Sim, Isaac ROS, VSLAM, Nav2), and VLA (Whisper, LLM planning, multimodal robotics); Hardware specifications must be clearly documented; Weekly plan covering Weeks 1-13 with assessments
 
-[PRINCIPLE__DESCRIPTION]
-
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Development Workflow
+Two-phase workflow: 1) Write the complete book using Spec-Kit Plus tools, 2) Add RAG + features; All output must be reproducible and Spec-Kit Plus compliant; Content aligns 100% with course outline and hardware requirements
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+Constitution supersedes all other practices; All development must follow the two-phase approach strictly; Amendments require documentation and approval; All PRs/reviews must verify compliance with Spec-Kit Plus methodology
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-12-09 | **Last Amended**: 2025-12-09

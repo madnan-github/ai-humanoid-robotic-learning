@@ -208,3 +208,10 @@ Wait for consent; never auto-create ADRs. Group related decisions (stacks, authe
 
 ## Code Standards
 See `.specify/memory/constitution.md` for code quality, testing, performance, security, and architecture principles.
+
+## Active Technologies
+- Markdown, Docusaurus documentation framework + Docusaurus (already initialized), Node.js, npm/yarn (001-textbook-creation)
+- File-based (Markdown content in repository) (001-textbook-creation)
+
+## Recent Changes
+- 001-textbook-creation: Added Markdown, Docusaurus documentation framework + Docusaurus (already initialized), Node.js, npm/yarn
