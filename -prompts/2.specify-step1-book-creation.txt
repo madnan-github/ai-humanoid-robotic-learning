@@ -1,0 +1,46 @@
+/sp.specify Textbook: “Physical AI & Humanoid Robotics Learning” — Step 1 (Book Creation)
+
+Target audience:
+Students and early-career learners studying Physical AI, humanoid robotics, and simulation fundamentals.
+
+Goal:
+Create a complete, structured, learning-focused textbook suitable for Docusaurus (which is already initialized with its default settings), based on the full course outline.
+
+Scope:
+Write the entire textbook.  
+All material must be educational, conceptual, and guidance-oriented.  
+NO executable robotics applications, full robot control programs, or deployment code.
+
+Content requirements:
+- Four modules (learning-focused):
+  1) ROS 2: High-level concepts, simple illustrative code snippets (non-executable), nodes/topics/services, URDF, rclpy basics.
+  2) Digital Twin: Concepts of Gazebo physics, Unity visualization, sensor simulation (LiDAR, Depth, IMU), diagrams and workflow examples.
+  3) NVIDIA Isaac: High-level overview of Isaac Sim, Isaac ROS, VSLAM, Nav2, synthetic data—only conceptual examples and short illustrative snippets.
+  4) Vision-Language-Action: Whisper basics, LLM planning concepts, multimodal robotics—example snippets for understanding, not deployment.
+
+- Weekly learning structure:
+  13 weeks → each converted into clear, simple chapters with learning outcomes and practice tasks.
+
+- Learning material:
+  Explanations, diagrams, conceptual flows, and *non-executable* code snippets that illustrate understanding only.
+
+- Assessments (learning-level):
+  ROS 2 package design exercise  
+  Gazebo simulation planning task  
+  Isaac perception concept workflow  
+  Capstone design: Autonomous Humanoid (voice → plan → navigate → perceive → manipulate), **described conceptually**, not implemented in code.
+
+- Hardware guidance:
+  Explain workstation requirements (RTX GPUs), Jetson Orin kits, sensors, robot options (Unitree/OP3/Hiwonder), cloud vs on-premise choices.
+  **All hardware guidance must be descriptive and educational only — NOT instructions for controlling or deploying robots.**
+
+Success criteria:
+- A complete, pedagogically sound textbook  
+- Docusaurus-ready Markdown with clear chapter structure  
+- Content is purely learning-focused  
+- No robot-running code, no ROS packages, no launch files, no Isaac scripts  
+
+Not included:
+- Robot control programs, full ROS/Isaac software packages, deployable robotics systems  
+- Code intended to run robots in real or simulated environments  
+- RAG or backend features (reserved for Step 2)  

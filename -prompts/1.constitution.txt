@@ -1,0 +1,55 @@
+/sp.constitution
+Project: Two-Step AI-Native Textbook + RAG System for “Physical AI & Humanoid Robotics Learning”
+Note: A Docusaurus project is ALREADY initialized with its default settings for reference.
+
+------------------------------------------------------------
+STEP 1 — BOOK CREATION (Write the Complete Textbook First)
+------------------------------------------------------------
+Principles:
+• Accuracy, clarity, and structure based on the provided course outline  
+• Book written entirely using Spec-Kit Plus (sp.book → chapters → pages)  
+• Output must fit directly into the existing Docusaurus project
+
+Book Requirements:
+• Full coverage of 4 modules:
+  – ROS 2 (nodes, topics, URDF, rclpy)
+  – Digital Twin (Gazebo, Unity, sensors)
+  – NVIDIA Isaac (Isaac Sim, Isaac ROS, VSLAM, Nav2)
+  – VLA (Whisper, LLM planning, multimodal robotics)
+• Include weekly plan (Weeks 1–13), assessments, and hardware specs  
+• Provide diagrams, examples, sample code (ROS2, Gazebo, Isaac, Whisper)  
+• Must be fully deployable to GitHub Pages once Step 1 is completed
+
+Success Criteria (Step 1):
+• A complete, organized Docusaurus textbook  
+• No dependency on Step 2 features  
+• Content aligns 100% with course outline and hardware requirements
+
+------------------------------------------------------------
+STEP 2 — RAG CHATBOT + ADVANCED FEATURES (After Step 1)
+------------------------------------------------------------
+RAG Requirements:
+• Embedded chatbot using:
+  – OpenAI Agents / ChatKit SDKs
+  – FastAPI backend  
+  – Neon Serverless Postgres  
+  – Qdrant Cloud (vector store)
+• Must answer using full book OR user-selected text
+
+Advanced Features:
+• Claude Code Subagents + Skills  
+• Signup/Signin with better-auth  
+• Personalized chapter button  
+• “Translate to Urdu” button  
+
+Success Criteria (Step 2):
+• Fully functional RAG chatbot integrated in the Docusaurus site  
+• Optional personalization + translation features working seamlessly  
+
+------------------------------------------------------------
+Global Standards:
+• Two-phase workflow:  
+  1) Write the book → 2) Add RAG + features  
+• Keep steps fully separate  
+• All output must be reproducible and Spec-Kit Plus compliant
+------------------------------------------------------------

@@ -1,0 +1,47 @@
+/sp.specify Interactive Features: “Physical AI & Humanoid Robotics Learning” — Step 2 (RAG System)
+
+Target audience:
+Readers of the completed textbook who need an AI-powered learning assistant.
+
+Goal:
+Enhance the textbook with an embedded RAG chatbot and optional interactive features.
+
+Scope:
+Start only after the Step 1 textbook is completed.  
+All outputs relate ONLY to information retrieval, user interaction, and learning support.  
+NO code for controlling robots or running robotics applications.
+
+Core requirements:
+- Embedded RAG chatbot using:
+  • OpenAI Agents or ChatKit SDKs  
+  • FastAPI backend  
+  • Neon Serverless Postgres  
+  • Qdrant Cloud vector store  
+
+- Capabilities:
+  • Answer conceptual questions about the book  
+  • Answer based on user-selected text  
+  • Provide chapter-relevant explanations  
+  • Strictly text-based educational responses
+
+Optional enhancements:
+- Authentication (better-auth)  
+- Personalized chapter adaptation  
+- “Translate to Urdu” toggle  
+- Claude Code Subagents + Skills for reusable knowledge patterns  
+
+Technical requirements:
+- Front-end components for Docusaurus  
+- Backend architecture for query routing  
+- Document ingestion pipeline for **book content only**  
+- All code generated must focus solely on RAG functionality, NOT robotics execution
+
+Success criteria:
+- Fully functional RAG chatbot inside the Docusaurus site  
+- Optional personalization and translation features working  
+- No robotics execution or control code generated  
+
+Not included:
+- Implementation of robot control systems  
+- Executable ROS/Isaac scripts  
+- Real-robot or simulated-robot deployment logic  

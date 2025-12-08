@@ -1,0 +1,25 @@
+/sp.plan Textbook Project — Step 1 (Book Creation)
+
+Create:
+- Chapter architecture for the full textbook (modules → weeks → chapters)
+- Content development plan: concepts, diagrams, non-executable code snippets, exercises
+- Research-concurrent workflow for robotics topics (research while writing each section)
+- Quality validation rules focused on clarity, pedagogy, and accuracy
+
+Decisions needing documentation:
+- Chapter ordering per 13-week structure
+- Depth level for each module (ROS2, Gazebo, Isaac, VLA)
+- What concepts get diagrams vs. code snippets
+- Boundaries of allowed code (illustrative only; no robot-running programs)
+- Format of hardware guidance (descriptive only)
+
+Testing strategy:
+- Textbook compiles cleanly in Docusaurus
+- Chapters follow intended weekly learning progression
+- Snippets remain non-executable and purely explanatory
+- Hardware guidance stays conceptual and safe
+- No Step 2 (RAG/backend) elements appear in Step 1
+
+Technical details:
+- Organize by phases: Foundation → Modules → Weekly Chapters → Assessments
+- Use learning-first structure: Concept → Example → Exercise → Summary
